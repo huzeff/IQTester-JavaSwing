@@ -29,14 +29,17 @@ A **Java Swing-based desktop application** that lets users test their IQ level w
 
   ## Screenshots
 
-### Login Screen
-![Login Screen](Screenshots/login.png)
+### Front Screen
+![Login Screen](Screenshots/front.png)
 
-### ATM Dashboard
-![ATM Dashboard](Screenshots/dashboard.png)
+### Rules Screen
+![ATM Dashboard](Screenshots/rules.png)
 
-### Deposit Money
-![Deposit](Screenshots/deposit.png)
+### Test Screen
+![Deposit](Screenshots/test.png)
+
+### Score Screen
+![Deposit](Screenshots/score.png)
 
 ## ⚡ How to Run  
 
